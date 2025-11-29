@@ -6,7 +6,7 @@ import java.io.InputStreamReader;
 public class Bank {
     public static void main(String[] args){
 
-        // reader is created
+
         BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
         int choice;
         String userName;
